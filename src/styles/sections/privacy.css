@@ -1,0 +1,33 @@
+.privacy-container {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-std-margin);
+}
+
+.privacy-updated {
+  text-align: center;
+  font-style: italic;
+}
+
+.privacy-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.privacy-block > :not(h2) {
+  margin-left: 0.3rem;
+}
+
+.privacy-block h2 {
+  margin-bottom: 0; /* spacing comes from the gap above */
+}
+
+.privacy-block li + li {
+  margin-top: 0.25rem;
+}
+
+.privacy-container a {
+  color: var(--color-primary);
+}

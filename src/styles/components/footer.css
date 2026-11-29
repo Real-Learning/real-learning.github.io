@@ -2,7 +2,7 @@
 footer {
   background: var(--color-header-bg);
   color: #ffffff;
-  padding: 3rem 1.5rem;
+  padding: 3rem 1rem;
   margin-top: auto;
 }
 
@@ -16,36 +16,24 @@ footer {
 @media (width < 768px) {
   .footer-content {
     flex-direction: column-reverse;
-    padding: 0 20px;
+    padding: 0 1.5rem;
     gap: 2rem;
   }
 }
 
-/* === footer logo and copyright === */
-.footer-logo-section {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-footer .logo {
-  height: 40px;
-}
-
-/* === footer links sections === */
-.footer-links {
+/* === footer columns === */
+.footer-column {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  min-width: 100px;
 }
 
-.footer-links > p {
+.footer-column > p {
   align-self: flex-start;
   color: #ffffff;
 }
 
-.footer-links h1 {
+.footer-column h1 {
   text-align: left;
   font-size: 1rem;
   margin-bottom: 0;
@@ -53,15 +41,21 @@ footer .logo {
   letter-spacing: 0.05rem;
 }
 
-.footer-links p {
+.footer-column p {
   color: color-mix(in srgb, currentcolor 80%, var(--color-header-bg) 20%);
 }
 
-.footer-links a {
+/* === footer logo === */
+footer .logo {
+  height: 40px;
+}
+
+/* === footer links === */
+.footer-content a {
   color: inherit;
 }
 
-.footer-links a:hover {
+.footer-content a:hover {
   color: var(--color-primary);
 }
 

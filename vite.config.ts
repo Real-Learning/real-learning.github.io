@@ -17,6 +17,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         about: resolve(__dirname, 'about.html'),
         faq: resolve(__dirname, 'faq.html'),
+        privacy: resolve(__dirname, 'privacy.html'),
         careers: resolve(__dirname, 'careers.html'),
         signup: resolve(__dirname, 'signup.html'),
         offer: resolve(__dirname, 'offer.html'),

@@ -39,7 +39,7 @@ header .logo {
   align-items: center;
   height: 100%;
   max-width: 80%; /* scales logo down on hyper narrow screens */
-  padding: 0 10px;
+  padding-left: 20px;
 }
 
 header nav {
