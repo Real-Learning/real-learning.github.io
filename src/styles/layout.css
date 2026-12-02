@@ -70,6 +70,12 @@ h1 {
   margin-bottom: var(--section-std-margin);
 }
 
+.h1-subtitle {
+  text-align: center;
+  font-size: var(--section-font-size);
+  margin-bottom: var(--section-std-margin);
+}
+
 h2 {
   font-size: var(--section-font-size-h2);
   margin-bottom: calc(0.4 * var(--section-font-size-h2));
